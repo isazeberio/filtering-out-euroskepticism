@@ -130,4 +130,4 @@ An earlier version of this model was developed for my master's thesis in Computa
 
 ## Contact
 
-Isabela Zeberio, University of Amsterdam · [i.zeberioaguerrevere@uva.nl](mailto:i.zeberioaguerrevere@uva.nl) · [isazeberio.github.io](https://isazeberio.github.io/)
+Isabela Zeberio, University of Amsterdam · [i.zeberioaguerrevere@uva.nl](mailto:i.zeberioaguerrevere@uva.nl) · [isabelazeberio.com](https://isabelazeberio.com/)
