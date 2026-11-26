@@ -1,0 +1,16 @@
+# ==============================================================================
+# Python Dependencies for Brexit Replication Package
+# ==============================================================================
+# Install all packages with: pip install -r requirements.txt
+#
+# These packages are required for the Python analysis scripts:
+# - Data_Reader.py (single model variance analysis → Figure 4)
+# - Full_Reader.py (all models variance analysis → Figure 5)
+# ==============================================================================
+
+# Core data analysis
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Plotting
+matplotlib>=3.6.0
